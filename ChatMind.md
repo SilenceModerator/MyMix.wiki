@@ -1,1 +1,1 @@
-[ChatMind](https://chatgpt.com/canvas/shared/68faebfb623c81919e6ad22b0afb0c01)
+[chat_app_whatsapp_discord.html](https://github.com/user-attachments/files/23111818/chat_app_whatsapp_discord.html)
