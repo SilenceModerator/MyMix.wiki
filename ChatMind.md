@@ -1,0 +1,1 @@
+[ChatMind](https://chatgpt.com/canvas/shared/68faebfb623c81919e6ad22b0afb0c01)
